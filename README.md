@@ -89,7 +89,7 @@ The image tag above is a temporary compatibility identifier. There is currently 
 
 ## Related Ecosystem
 
-- `DGAF-Framework` — related governance/evaluation research track
+- [Agentic Governance Orchestrator (AGO)](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator) — related governance/evaluation research track
 - `resumeapex-eval` — separate benchmark/evaluation track
 - `Driftwatch` — separate drift-detection track
 - `sentinel-governance` — separate CI/integrity track
